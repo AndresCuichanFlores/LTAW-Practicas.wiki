@@ -7,6 +7,8 @@
 * [Habilidades](#Habilidades)
 * [Especificaciones del PC](#especificaciones-del-pc)
 * [Bootcamp de Fronted y Backend](#Bootcamp-de-Fronted-y-Backend)
+* [Autor](#Autor)
+* [Licencia](#Licencia)
 
 ### Perfil
 
@@ -17,10 +19,6 @@
 * 👽 Soy un experto en lenguajes de **programación extraterrestres**. ¿JavaScript? Pff, eso es para principiantes. ¡Yo hablo fluidamente en 'Java-Marciano' y 'Python del Espacio Profundo.
 
 * 😏 Mi vida es como una línea de código: siempre en constante evolución, llena de errores inesperados y ocasionalmente, con un final feliz. ¡Pero al menos tengo **control+Z** para deshacer los errores!
-
-
-
-
 
 
 ### Habilidades
@@ -47,6 +45,14 @@
 > Gráfica: NVIDIA GeForce RTX 3070 Ti 
 
 
-#### Bootcamp de Fronted y Backend
+### Bootcamp de Fronted y Backend
 
 * [BABELCAMP 2022](https://github.com/andrescuichan?tab=repositories)
+
+### Autor
+
+[Flavio Andrés Cuichan Flores](https://github.com/AndresCuichanFlores)
+
+### Licencia
+
+![](https://github.com/AndresCuichanFlores/LTAW-Practicas/blob/82da1f77668455ef7e980079756c103a75885353/P0/wiki/licenciabysa.png)
