@@ -1,5 +1,21 @@
 ![](https://github.com/AndresCuichanFlores/LTAW-Practicas/blob/569a5ae1a891727c2e24d7b1fa7df6fa1054969d/P1/wiki/fotoPrincipalPractica1.png)
 
+# Documentación técnica
+
+## Servidor web
+Nuestro servidor web esta escrito en JavaScript. Hemos importado librerías para crear el servidor (http) y para leer archivos (fs). El servidor escucha en el puerto 9000 y con el origen de url http://localhost:9000. Cualquier request que le llega al servidor este lo maneja a través de su función callback.
+
+El funcionamiento es el siguiente:
+1. Activamos el servidor con el comando `node tienda.js`
+2. Cualquier request lo recibe el servidor
+3. Lee el recurso del request 
+4. Envía un response con el recurso leído.
+
+Si accedemos a una página el cual no podamos leer su archivo aparecerá un página de error con un 404.
+
+## Páginas web
+Las páginas web que utilizamos están hechas con html y css. Tenemos 4 páginas html con sus correspondientes css excepto la página de error. La página principal tiene un JavaScript integrado en el html que hace cambiar la foto principal cada 5 segundos.
+
 # Manual de usuario
 
 **Página principal arriba**
@@ -26,7 +42,6 @@ En esta página podemos hacer lo siguiente:
 
 **Página Japon**
 ![](https://github.com/AndresCuichanFlores/LTAW-Practicas/blob/569a5ae1a891727c2e24d7b1fa7df6fa1054969d/P1/wiki/practica1_foto4.png)
-
 En esta página podemos hacer lo siguiente:
 
 * Podemos apreciar el mapa completo de Japon a la derecha. 
@@ -36,7 +51,6 @@ En esta página podemos hacer lo siguiente:
 
 **Página China**
 ![](https://github.com/AndresCuichanFlores/LTAW-Practicas/blob/569a5ae1a891727c2e24d7b1fa7df6fa1054969d/P1/wiki/practica1_foto5.png)
-
 En esta página podemos hacer lo siguiente:
 
 * Podemos apreciar el mapa completo de Chinaa la izquierda. 
